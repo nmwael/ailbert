@@ -1,0 +1,69 @@
+{
+  "strip": {
+    "title": "Haiku-Driven Development",
+    "date": "2026-11-23"
+  },
+  "panels": [
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 35,
+          "positionY": 78
+        },
+        {
+          "id": "worker",
+          "pose": "standing",
+          "expression": "stressed",
+          "positionX": 70,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "Every commit message must now be a haiku.",
+        "targetX": 36,
+        "targetY": 26,
+        "style": "shout"
+      }
+    },
+    {
+      "background": "cubicle",
+      "actors": [
+        {
+          "id": "worker",
+          "pose": "standing",
+          "expression": "stressed",
+          "positionX": 42,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "Fixed one bug. Four days. Three were the haiku.",
+        "targetX": 57,
+        "targetY": 26,
+        "style": "speech"
+      }
+    },
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 38,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "Worth it. Leadership can't read code, but they love poetry.",
+        "targetX": 52,
+        "targetY": 26,
+        "style": "speech"
+      }
+    }
+  ]
+}

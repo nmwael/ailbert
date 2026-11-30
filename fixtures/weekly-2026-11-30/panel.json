@@ -1,0 +1,62 @@
+{
+  "strip": {
+    "title": "Typo with Benefits",
+    "date": "2026-11-30"
+  },
+  "panels": [
+    {
+      "background": "cubicle",
+      "actors": [
+        {
+          "id": "worker",
+          "pose": "standing",
+          "expression": "stressed",
+          "positionX": 40,
+          "positionY": 94
+        }
+      ],
+      "bubble": {
+        "text": "Our AI flags standup typos as compliance risks.",
+        "targetX": 50,
+        "targetY": 22,
+        "style": "speech"
+      }
+    },
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 60,
+          "positionY": 94
+        }
+      ],
+      "bubble": {
+        "text": "Add an alignment workshop to reassure it.",
+        "targetX": 52,
+        "targetY": 24,
+        "style": "shout"
+      }
+    },
+    {
+      "background": "office",
+      "actors": [
+        {
+          "id": "cfo",
+          "pose": "standing",
+          "expression": "frustrated",
+          "positionX": 50,
+          "positionY": 94
+        }
+      ],
+      "bubble": {
+        "text": "Approved. The typo now owns a budget line.",
+        "targetX": 50,
+        "targetY": 22,
+        "style": "whisper"
+      }
+    }
+  ]
+}

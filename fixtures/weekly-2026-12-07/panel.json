@@ -1,0 +1,62 @@
+{
+  "strip": {
+    "title": "Standup Optimization",
+    "date": "2026-12-07"
+  },
+  "panels": [
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 35,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "I hired an AI to make our daily standups shorter.",
+        "targetX": 62,
+        "targetY": 24,
+        "style": "speech"
+      }
+    },
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "worker",
+          "pose": "standing",
+          "expression": "stressed",
+          "positionX": 35,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "It expanded my 10-second update into a 12-page report.",
+        "targetX": 62,
+        "targetY": 24,
+        "style": "speech"
+      }
+    },
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 35,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "Perfect. Standup is now a quarterly reading.",
+        "targetX": 62,
+        "targetY": 24,
+        "style": "speech"
+      }
+    }
+  ]
+}

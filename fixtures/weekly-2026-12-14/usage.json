@@ -1,0 +1,10 @@
+{
+  "tokens": {
+    "total": 11964,
+    "input": 10517,
+    "output": 369,
+    "reasoning": 1078
+  },
+  "cost": 0,
+  "attempts": 1
+}

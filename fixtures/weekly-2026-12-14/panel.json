@@ -1,0 +1,62 @@
+{
+  "strip": {
+    "title": "Automated Standup",
+    "date": "2026-12-14"
+  },
+  "panels": [
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 35,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "We replaced standups with an AI that summarizes our progress.",
+        "targetX": 62,
+        "targetY": 28,
+        "style": "speech"
+      }
+    },
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "worker",
+          "pose": "standing",
+          "expression": "stressed",
+          "positionX": 35,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "It says we're blocked waiting for its own summary.",
+        "targetX": 62,
+        "targetY": 28,
+        "style": "speech"
+      }
+    },
+    {
+      "background": "meeting-room",
+      "actors": [
+        {
+          "id": "boss",
+          "pose": "standing",
+          "expression": "neutral",
+          "positionX": 35,
+          "positionY": 78
+        }
+      ],
+      "bubble": {
+        "text": "Perfect. Schedule a standup to unblock the summary.",
+        "targetX": 62,
+        "targetY": 28,
+        "style": "speech"
+      }
+    }
+  ]
+}
